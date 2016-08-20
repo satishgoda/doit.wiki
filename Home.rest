@@ -2,4 +2,4 @@
 About the Fork
 ##############
 
-As part of my research on open-source dependency setup, analysis and execution tools, I am looking into ``doit``
+As part of my research on open-source dependency setup, analysis and execution tools, I am looking into ``doit`` - http://pydoit.org
